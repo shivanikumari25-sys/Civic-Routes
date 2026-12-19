@@ -1,0 +1,82 @@
+
+.protected-loading {
+  min-height: 100vh;
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: #f8fafc;
+}
+
+.protected-denied {
+  min-height: 100vh;
+  width: 100%;
+  padding: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #eff6ff, #f8fafc);
+}
+
+.protected-denied-card {
+  width: 100%;
+  max-width: 450px;
+  padding: 40px 30px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 40px rgba(15, 23, 42, 0.08);
+  animation: protected-appear 0.4s ease;
+}
+
+.protected-denied-icon {
+  width: 85px;
+  height: 85px;
+  margin: 0 auto 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.protected-denied-card h2 {
+  color: #1e293b;
+  font-size: 25px;
+  margin-bottom: 12px;
+}
+
+.protected-denied-card p {
+  color: #64748b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin-bottom: 25px;
+}
+
+.protected-denied-card button {
+  min-width: 150px;
+}
+
+@keyframes protected-appear {
+  from {
+    opacity: 0;
+    transform: translateY(15px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 480px) {
+  .protected-denied-card {
+    padding: 30px 20px;
+  }
+
+  .protected-denied-card h2 {
+    font-size: 21px;
+  }
+}

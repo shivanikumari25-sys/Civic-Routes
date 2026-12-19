@@ -1,0 +1,133 @@
+
+.cr-navbar {
+  background: #ffffff;
+  border-bottom: 1px solid #e5e7eb;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  width: 100%;
+}
+
+.cr-navbar-container {
+  max-width: 1400px;
+  margin: auto;
+  padding: 14px 5%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+}
+
+.cr-navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  text-decoration: none;
+  color: #1e3a8a;
+  font-size: 23px;
+  font-weight: 800;
+  white-space: nowrap;
+}
+
+.cr-navbar-brand svg {
+  color: #2563eb;
+}
+
+.cr-navbar-menu {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.cr-navbar-menu > a {
+  color: #475569;
+  text-decoration: none;
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.cr-navbar-menu > a:hover,
+.cr-navbar-menu > a.active {
+  color: #2563eb;
+}
+
+.cr-navbar-auth,
+.cr-navbar-user {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.cr-login-link {
+  text-decoration: none;
+  color: #2563eb;
+}
+
+.cr-register-link {
+  text-decoration: none;
+  background: #2563eb;
+  color: white;
+  padding: 11px 17px;
+  border-radius: 8px;
+}
+
+.cr-navbar-user a {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  text-decoration: none;
+  color: #1e293b;
+}
+
+.cr-navbar-user button {
+  background: #fee2e2;
+  color: #dc2626;
+  border: none;
+  padding: 9px 13px;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.cr-menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  cursor: pointer;
+  color: #1e293b;
+}
+
+@media (max-width: 900px) {
+  .cr-menu-toggle {
+    display: flex;
+  }
+
+  .cr-navbar-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    width: 100%;
+    padding: 22px;
+    background: white;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 18px;
+    border-bottom: 1px solid #e5e7eb;
+    box-shadow: 0 8px 15px rgba(0, 0, 0, 0.08);
+  }
+
+  .cr-menu-active {
+    display: flex;
+  }
+
+  .cr-navbar-user,
+  .cr-navbar-auth {
+    flex-wrap: wrap;
+  }
+}
+
+@media (max-width: 400px) {
+  .cr-navbar-brand {
+    font-size: 19px;
+  }
+}

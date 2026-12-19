@@ -1,0 +1,301 @@
+
+/* =========================================
+   CIVIC ROUTES - NOTIFICATION CARD
+   Advanced Responsive Styling
+========================================= */
+
+.notification-card {
+  --notification-primary: #2563eb;
+
+  width: 100%;
+  min-width: 0;
+
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  padding: 20px;
+
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 16px;
+
+  box-shadow: 0 4px 15px rgba(15, 23, 42, 0.035);
+
+  position: relative;
+  overflow: hidden;
+
+  transition:
+    transform 0.25s ease,
+    box-shadow 0.25s ease,
+    border-color 0.25s ease;
+}
+
+/* Hover */
+
+.notification-card:hover {
+  transform: translateY(-3px);
+
+  border-color: #bfdbfe;
+
+  box-shadow: 0 12px 28px rgba(37, 99, 235, 0.08);
+}
+
+/* Unread notification */
+
+.notification-card.unread {
+  background: #f8fbff;
+  border-left: 4px solid #2563eb;
+}
+
+/* Read notification */
+
+.notification-card.read {
+  background: #ffffff;
+  opacity: 0.85;
+}
+
+/* =========================================
+   ICON
+========================================= */
+
+.notification-icon {
+  width: 46px;
+  height: 46px;
+
+  flex-shrink: 0;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border-radius: 13px;
+}
+
+/* Icon variations */
+
+.notification-icon.info {
+  color: #2563eb;
+  background: #eff6ff;
+}
+
+.notification-icon.success {
+  color: #15803d;
+  background: #f0fdf4;
+}
+
+.notification-icon.warning {
+  color: #d97706;
+  background: #fffbeb;
+}
+
+.notification-icon.error {
+  color: #dc2626;
+  background: #fef2f2;
+}
+
+/* =========================================
+   CONTENT
+========================================= */
+
+.notification-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.notification-content h4 {
+  margin: 0 0 7px;
+
+  color: #172033;
+
+  font-size: 15px;
+  font-weight: 750;
+  line-height: 1.5;
+
+  overflow-wrap: anywhere;
+}
+
+.notification-content p {
+  margin: 0;
+
+  color: #64748b;
+
+  font-size: 13px;
+  line-height: 1.7;
+
+  overflow-wrap: anywhere;
+}
+
+/* Time */
+
+.notification-time {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+
+  margin-top: 12px;
+
+  color: #94a3b8;
+
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.notification-time svg {
+  flex-shrink: 0;
+}
+
+/* =========================================
+   ACTION BUTTONS
+========================================= */
+
+.notification-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  flex-shrink: 0;
+}
+
+.notification-actions button {
+  width: 36px;
+  height: 36px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #64748b;
+
+  cursor: pointer;
+
+  transition:
+    color 0.2s ease,
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.2s ease;
+}
+
+.notification-actions button:first-child:hover {
+  color: #15803d;
+  background: #f0fdf4;
+  border-color: #bbf7d0;
+}
+
+.notification-actions button:last-child:hover {
+  color: #dc2626;
+  background: #fef2f2;
+  border-color: #fecaca;
+}
+
+.notification-actions button:active {
+  transform: scale(0.94);
+}
+
+.notification-actions button:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 2px;
+}
+
+/* =========================================
+   TABLET RESPONSIVE
+========================================= */
+
+@media (max-width: 1024px) {
+  .notification-card {
+    padding: 17px;
+    gap: 13px;
+  }
+
+  .notification-icon {
+    width: 42px;
+    height: 42px;
+  }
+
+  .notification-content h4 {
+    font-size: 14px;
+  }
+}
+
+/* =========================================
+   MOBILE RESPONSIVE
+========================================= */
+
+@media (max-width: 640px) {
+  .notification-card {
+    padding: 15px;
+    gap: 11px;
+
+    border-radius: 13px;
+  }
+
+  .notification-card:hover {
+    transform: none;
+  }
+
+  .notification-icon {
+    width: 38px;
+    height: 38px;
+    border-radius: 11px;
+  }
+
+  .notification-icon svg {
+    width: 19px;
+    height: 19px;
+  }
+
+  .notification-content h4 {
+    font-size: 13px;
+  }
+
+  .notification-content p {
+    font-size: 12px;
+  }
+
+  .notification-actions {
+    gap: 5px;
+  }
+
+  .notification-actions button {
+    width: 31px;
+    height: 31px;
+    border-radius: 8px;
+  }
+
+  .notification-actions button svg {
+    width: 15px;
+    height: 15px;
+  }
+
+  .notification-time {
+    font-size: 10px;
+  }
+}
+
+/* Extra small screens */
+
+@media (max-width: 380px) {
+  .notification-card {
+    flex-wrap: wrap;
+  }
+
+  .notification-content {
+    flex-basis: calc(100% - 55px);
+  }
+
+  .notification-actions {
+    width: 100%;
+    justify-content: flex-end;
+    padding-top: 5px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .notification-card,
+  .notification-actions button {
+    transition: none;
+  }
+}

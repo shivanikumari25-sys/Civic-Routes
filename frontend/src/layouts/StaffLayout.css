@@ -1,0 +1,264 @@
+
+/* =====================================
+   CIVIC ROUTES - STAFF LAYOUT
+===================================== */
+
+.cr-staff-layout {
+  --staff-primary: #0d9488;
+  --staff-sidebar: #102a2a;
+  --staff-bg: #f1f5f9;
+
+  width: 100%;
+  min-height: 100vh;
+
+  display: flex;
+  background: var(--staff-bg);
+
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Sidebar */
+
+.cr-staff-sidebar {
+  width: 260px;
+  min-width: 260px;
+  min-height: 100vh;
+
+  background: var(--staff-sidebar);
+
+  position: sticky;
+  top: 0;
+  align-self: flex-start;
+
+  z-index: 1001;
+}
+
+/* Main */
+
+.cr-staff-main {
+  flex: 1;
+  min-width: 0;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+}
+
+/* Header */
+
+.cr-staff-header {
+  height: 76px;
+  padding: 0 30px;
+
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+
+  background: #ffffff;
+  border-bottom: 1px solid #e2e8f0;
+
+  position: sticky;
+  top: 0;
+  z-index: 900;
+
+  box-sizing: border-box;
+}
+
+.cr-staff-header-left {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.cr-staff-brand {
+  display: flex;
+  align-items: center;
+  gap: 11px;
+}
+
+.cr-staff-brand-icon {
+  width: 42px;
+  height: 42px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #ccfbf1;
+  color: var(--staff-primary);
+
+  border-radius: 12px;
+}
+
+.cr-staff-brand h2 {
+  margin: 0;
+  color: #172033;
+  font-size: 17px;
+  font-weight: 750;
+}
+
+.cr-staff-brand span {
+  display: block;
+  margin-top: 4px;
+
+  color: #94a3b8;
+  font-size: 11px;
+}
+
+/* Header Status */
+
+.cr-staff-header-right {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+
+  color: #475569;
+  font-size: 13px;
+  font-weight: 650;
+}
+
+.cr-staff-online-dot {
+  width: 9px;
+  height: 9px;
+
+  border-radius: 50%;
+  background: #10b981;
+}
+
+/* Menu */
+
+.cr-staff-menu-btn {
+  display: none;
+  align-items: center;
+  justify-content: center;
+
+  width: 42px;
+  height: 42px;
+
+  border: 1px solid #e2e8f0;
+  border-radius: 10px;
+
+  background: #ffffff;
+  color: #334155;
+
+  cursor: pointer;
+}
+
+/* Content */
+
+.cr-staff-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+
+  padding: 28px;
+  box-sizing: border-box;
+}
+
+/* Footer */
+
+.cr-staff-footer {
+  padding: 17px 28px;
+
+  background: #ffffff;
+  border-top: 1px solid #e2e8f0;
+}
+
+.cr-staff-footer p {
+  margin: 0;
+
+  color: #94a3b8;
+  font-size: 12px;
+  text-align: center;
+}
+
+/* Overlay */
+
+.cr-staff-overlay {
+  display: none;
+}
+@media (max-width: 1024px) {
+  .cr-staff-sidebar {
+    width: 230px;
+    min-width: 230px;
+  }
+
+  .cr-staff-content {
+    padding: 22px;
+  }
+
+  .cr-staff-header {
+    padding: 0 22px;
+  }
+}
+@media (max-width: 768px) {
+  .cr-staff-sidebar {
+    position: fixed;
+    top: 0;
+    left: 0;
+
+    width: 260px;
+    min-width: 260px;
+    height: 100dvh;
+
+    transform: translateX(-100%);
+    transition: transform 0.3s ease;
+
+    overflow-y: auto;
+    z-index: 1100;
+  }
+
+  .cr-staff-sidebar.active {
+    transform: translateX(0);
+  }
+
+  .cr-staff-overlay {
+    display: block;
+    position: fixed;
+    inset: 0;
+
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(2px);
+
+    z-index: 1050;
+  }
+
+  .cr-staff-menu-btn {
+    display: flex;
+  }
+
+  .cr-staff-header {
+    height: 68px;
+    padding: 0 16px;
+  }
+
+  .cr-staff-content {
+    padding: 18px 15px;
+  }
+
+  .cr-staff-footer {
+    padding: 15px;
+  }
+}
+@media (max-width: 480px) {
+  .cr-staff-brand-icon {
+    width: 37px;
+    height: 37px;
+  }
+
+  .cr-staff-brand h2 {
+    font-size: 15px;
+  }
+
+  .cr-staff-brand span {
+    font-size: 10px;
+  }
+
+  .cr-staff-header-right {
+    font-size: 10px;
+  }
+
+  .cr-staff-content {
+    padding: 14px 11px;
+  }
+}

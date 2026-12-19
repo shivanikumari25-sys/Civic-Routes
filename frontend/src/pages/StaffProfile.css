@@ -1,0 +1,106 @@
+
+.sp-container {
+  min-height: 100vh;
+  background: #f5f7fb;
+  padding: 30px;
+}
+
+.sp-back {
+  display: inline-block;
+  color: #2563eb;
+  text-decoration: none;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.sp-card {
+  max-width: 650px;
+  margin: auto;
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.sp-card h1 {
+  font-size: 28px;
+  margin-bottom: 8px;
+}
+
+.sp-subtitle {
+  color: #64748b;
+  margin-bottom: 25px;
+}
+
+.sp-card form {
+  display: flex;
+  flex-direction: column;
+}
+
+.sp-card label {
+  margin: 14px 0 8px;
+  font-weight: 600;
+  color: #334155;
+}
+
+.sp-card input,
+.sp-card textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  outline: none;
+}
+
+.sp-card input:focus,
+.sp-card textarea:focus {
+  border-color: #2563eb;
+}
+
+.sp-card input:disabled {
+  background: #f1f5f9;
+  cursor: not-allowed;
+}
+
+.sp-card button {
+  margin-top: 25px;
+  background: #2563eb;
+  border: none;
+  color: white;
+  padding: 14px;
+  border-radius: 8px;
+  font-size: 15px;
+  cursor: pointer;
+}
+
+.sp-card button:hover {
+  background: #1d4ed8;
+}
+
+.sp-success,
+.sp-error {
+  padding: 12px;
+  border-radius: 8px;
+  margin: 15px 0;
+}
+
+.sp-success {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.sp-error {
+  background: #fee2e2;
+  color: #991b1b;
+}
+
+@media (max-width: 600px) {
+  .sp-container {
+    padding: 15px;
+  }
+
+  .sp-card {
+    padding: 20px;
+  }
+}

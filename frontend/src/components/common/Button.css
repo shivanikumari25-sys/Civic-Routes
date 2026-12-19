@@ -1,0 +1,84 @@
+
+.cr-button {
+  border: none;
+  border-radius: 9px;
+  font-weight: 600;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  transition: all 0.25s ease;
+  font-family: inherit;
+}
+
+.cr-button-medium {
+  padding: 12px 22px;
+  font-size: 14px;
+}
+
+.cr-button-small {
+  padding: 8px 15px;
+  font-size: 12px;
+}
+
+.cr-button-large {
+  padding: 15px 28px;
+  font-size: 16px;
+}
+
+.cr-button-primary {
+  background: #2563eb;
+  color: white;
+}
+
+.cr-button-primary:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+.cr-button-secondary {
+  background: #e0f2fe;
+  color: #0369a1;
+}
+
+.cr-button-secondary:hover {
+  background: #bae6fd;
+}
+
+.cr-button-danger {
+  background: #dc2626;
+  color: white;
+}
+
+.cr-button-danger:hover {
+  background: #b91c1c;
+}
+
+.cr-button-outline {
+  background: transparent;
+  border: 1px solid #2563eb;
+  color: #2563eb;
+}
+
+.cr-button-outline:hover {
+  background: #eff6ff;
+}
+
+.cr-button-full {
+  width: 100%;
+}
+
+.cr-button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+  transform: none;
+}
+
+.cr-button-loader {
+  animation: cr-spin 1s linear infinite;
+}
+
+@keyframes cr-spin {
+  to { transform: rotate(360deg); }
+}

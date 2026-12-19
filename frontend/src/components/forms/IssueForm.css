@@ -1,0 +1,350 @@
+.cr-issue-form {
+  --primary: #2563eb;
+  --primary-dark: #1d4ed8;
+  --text: #172033;
+  --muted: #64748b;
+  --border: #e2e8f0;
+  --surface: #ffffff;
+
+  width: 100%;
+  max-width: 850px;
+  margin: 30px auto;
+  padding: 38px;
+  background: var(--surface);
+  border: 1px solid #e8edf5;
+  border-radius: 22px;
+  box-shadow:
+    0 15px 45px rgba(15, 23, 42, 0.07),
+    0 3px 10px rgba(15, 23, 42, 0.03);
+
+  display: flex;
+  flex-direction: column;
+  gap: 23px;
+  box-sizing: border-box;
+
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+.cr-form-heading {
+  margin-bottom: 8px;
+}
+
+.cr-form-heading h2 {
+  margin: 0 0 9px;
+  color: var(--text);
+  font-size: clamp(23px, 3vw, 30px);
+  font-weight: 750;
+  letter-spacing: -0.8px;
+}
+
+.cr-form-heading p {
+  margin: 0;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+.cr-form-group {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+}
+
+.cr-form-group > label {
+  color: #334155;
+  font-size: 14px;
+  font-weight: 650;
+}
+.cr-form-group input:not([type="file"]),
+.cr-form-group select,
+.cr-form-group textarea {
+  width: 100%;
+  min-height: 51px;
+  padding: 13px 15px;
+
+  border: 1.5px solid var(--border);
+  border-radius: 11px;
+
+  background: #f8fafc;
+  color: #1e293b;
+
+  font-size: 14px;
+  font-family: inherit;
+
+  outline: none;
+  box-sizing: border-box;
+
+  transition:
+    border-color 0.25s ease,
+    box-shadow 0.25s ease,
+    background 0.25s ease,
+    transform 0.25s ease;
+}
+
+.cr-form-group input::placeholder,
+.cr-form-group textarea::placeholder {
+  color: #94a3b8;
+}
+
+.cr-form-group input:hover,
+.cr-form-group select:hover,
+.cr-form-group textarea:hover {
+  border-color: #93c5fd;
+  background: #ffffff;
+}
+
+.cr-form-group input:focus,
+.cr-form-group select:focus,
+.cr-form-group textarea:focus {
+  border-color: var(--primary);
+  background: #ffffff;
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.11);
+}
+.cr-form-group select {
+  cursor: pointer;
+  appearance: auto;
+}
+.cr-form-group textarea {
+  min-height: 135px;
+  resize: vertical;
+  line-height: 1.7;
+}
+.cr-location-input {
+  position: relative;
+  width: 100%;
+}
+
+.cr-location-input svg {
+  position: absolute;
+  left: 15px;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--primary);
+  pointer-events: none;
+}
+
+.cr-location-input input {
+  padding-left: 44px !important;
+}
+.cr-upload-box {
+  width: 100%;
+  min-height: 125px;
+  padding: 22px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: 2px dashed #bfdbfe;
+  border-radius: 14px;
+
+  background: #f0f7ff;
+  color: #2563eb;
+
+  cursor: pointer;
+  text-align: center;
+  box-sizing: border-box;
+
+  transition: all 0.3s ease;
+}
+
+.cr-upload-box:hover {
+  border-color: var(--primary);
+  background: #e8f1ff;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(37, 99, 235, 0.08);
+}
+
+.cr-upload-box svg {
+  flex-shrink: 0;
+}
+
+.cr-upload-box span {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.cr-upload-box input[type="file"] {
+  display: none;
+}
+.cr-issue-submit {
+  width: 100%;
+  min-height: 54px;
+  margin-top: 5px;
+  padding: 14px 20px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: linear-gradient(
+    135deg,
+    #2563eb,
+    #1d4ed8
+  );
+
+  color: #ffffff;
+  font-size: 15px;
+  font-weight: 700;
+  font-family: inherit;
+
+  cursor: pointer;
+
+  box-shadow: 0 7px 18px rgba(37, 99, 235, 0.23);
+
+  transition: all 0.3s ease;
+}
+
+.cr-issue-submit:hover {
+  background: linear-gradient(
+    135deg,
+    #1d4ed8,
+    #1e40af
+  );
+
+  transform: translateY(-2px);
+  box-shadow: 0 11px 25px rgba(37, 99, 235, 0.3);
+}
+
+.cr-issue-submit:active {
+  transform: scale(0.98);
+}
+
+.cr-issue-submit:focus-visible {
+  outline: 3px solid #93c5fd;
+  outline-offset: 4px;
+}
+@media (min-width: 1440px) {
+  .cr-issue-form {
+    max-width: 900px;
+    padding: 45px;
+    gap: 26px;
+  }
+
+  .cr-form-group input:not([type="file"]),
+  .cr-form-group select {
+    min-height: 55px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1200px) {
+  .cr-issue-form {
+    max-width: 760px;
+    padding: 32px;
+  }
+}
+@media (min-width: 481px) and (max-width: 768px) {
+  .cr-issue-form {
+    max-width: 100%;
+    margin: 20px auto;
+    padding: 28px;
+    gap: 20px;
+    border-radius: 18px;
+  }
+
+  .cr-form-heading h2 {
+    font-size: 25px;
+  }
+
+  .cr-form-group input:not([type="file"]),
+  .cr-form-group select {
+    min-height: 49px;
+  }
+
+  .cr-form-group textarea {
+    min-height: 120px;
+  }
+}
+@media (max-width: 480px) {
+  .cr-issue-form {
+    width: 100%;
+    max-width: 100%;
+    margin: 12px auto;
+    padding: 20px 16px;
+    gap: 19px;
+    border-radius: 15px;
+    box-shadow: 0 6px 22px rgba(15, 23, 42, 0.06);
+  }
+
+  .cr-form-heading {
+    margin-bottom: 3px;
+  }
+
+  .cr-form-heading h2 {
+    font-size: 22px;
+    letter-spacing: -0.5px;
+  }
+
+  .cr-form-heading p {
+    font-size: 13px;
+  }
+
+  .cr-form-group {
+    gap: 8px;
+  }
+
+  .cr-form-group > label {
+    font-size: 13px;
+  }
+
+  .cr-form-group input:not([type="file"]),
+  .cr-form-group select {
+    min-height: 48px;
+    padding: 12px;
+    font-size: 14px;
+    border-radius: 9px;
+  }
+
+  .cr-form-group textarea {
+    min-height: 115px;
+    padding: 12px;
+    font-size: 14px;
+  }
+
+  .cr-location-input input {
+    padding-left: 40px !important;
+  }
+
+  .cr-upload-box {
+    min-height: 110px;
+    padding: 17px;
+  }
+
+  .cr-issue-submit {
+    min-height: 51px;
+    font-size: 14px;
+    border-radius: 10px;
+  }
+}
+@media (max-width: 350px) {
+  .cr-issue-form {
+    padding: 16px 12px;
+    gap: 16px;
+  }
+
+  .cr-form-heading h2 {
+    font-size: 20px;
+  }
+
+  .cr-form-group input:not([type="file"]),
+  .cr-form-group select,
+  .cr-form-group textarea {
+    font-size: 13px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .cr-issue-form *,
+  .cr-issue-form *::before,
+  .cr-issue-form *::after {
+    transition: none !important;
+    animation: none !important;
+    scroll-behavior: auto !important;
+  }
+}

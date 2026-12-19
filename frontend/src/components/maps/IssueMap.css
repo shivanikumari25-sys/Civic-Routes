@@ -1,0 +1,377 @@
+
+/* ==========================================
+   CIVIC ROUTES - ISSUE MAP
+   Advanced Responsive Map Design
+========================================== */
+
+.cr-issue-map-section {
+  width: 100%;
+  padding: 24px;
+  margin: 20px auto;
+
+  background: #ffffff;
+  border: 1px solid #e8edf5;
+  border-radius: 20px;
+
+  box-shadow: 0 8px 30px rgba(15, 23, 42, 0.06);
+
+  box-sizing: border-box;
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Heading */
+
+.cr-issue-map-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-bottom: 22px;
+}
+
+.cr-map-eyebrow {
+  display: inline-block;
+  margin-bottom: 8px;
+
+  color: #2563eb;
+  font-size: 10px;
+  font-weight: 800;
+  letter-spacing: 1.5px;
+}
+
+.cr-issue-map-heading h2 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 24px;
+  font-weight: 750;
+  letter-spacing: -0.5px;
+}
+
+.cr-issue-map-heading p {
+  margin: 0;
+  color: #64748b;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+/* Issue Count */
+
+.cr-map-count {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  padding: 10px 14px;
+  border-radius: 30px;
+
+  background: #eff6ff;
+  color: #2563eb;
+
+  font-size: 12px;
+  font-weight: 700;
+  white-space: nowrap;
+}
+
+.cr-map-count-dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #2563eb;
+  animation: cr-map-pulse 1.8s infinite;
+}
+
+@keyframes cr-map-pulse {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(37, 99, 235, 0.4);
+  }
+
+  50% {
+    box-shadow: 0 0 0 6px rgba(37, 99, 235, 0);
+  }
+}
+
+/* Map Container */
+
+.cr-issue-map-container {
+  width: 100%;
+  min-height: 300px;
+
+  overflow: hidden;
+  border-radius: 15px;
+  border: 1px solid #e2e8f0;
+
+  background: #eaf1f8;
+}
+
+.cr-leaflet-map {
+  width: 100%;
+  height: 100%;
+  min-height: 300px;
+  z-index: 1;
+}
+
+/* Custom Markers */
+
+.cr-map-marker-wrapper {
+  background: transparent;
+  border: none;
+}
+
+.cr-map-marker {
+  width: 26px;
+  height: 26px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  border: 3px solid #ffffff;
+  border-radius: 50% 50% 50% 0;
+
+  background: var(--marker-color);
+
+  transform: rotate(-45deg);
+
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.3);
+}
+
+.cr-map-marker span {
+  width: 7px;
+  height: 7px;
+  border-radius: 50%;
+  background: #ffffff;
+  transform: rotate(45deg);
+}
+
+/* Map Popup */
+
+.cr-map-popup {
+  min-width: 190px;
+  padding: 3px;
+  font-family: "Inter", sans-serif;
+}
+
+.cr-map-popup h3 {
+  margin: 0 0 7px;
+  color: #172033;
+  font-size: 15px;
+  font-weight: 750;
+}
+
+.cr-map-popup > p {
+  margin: 5px 0;
+  color: #64748b;
+  font-size: 12px;
+}
+
+.cr-popup-details {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin: 12px 0;
+}
+
+.cr-popup-details span {
+  color: #334155;
+  font-size: 11px;
+  font-weight: 600;
+}
+
+.cr-map-popup .cr-popup-location {
+  padding-top: 8px;
+  border-top: 1px solid #e2e8f0;
+  line-height: 1.5;
+}
+
+.cr-popup-button {
+  width: 100%;
+  margin-top: 9px;
+  padding: 10px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #2563eb;
+  color: #ffffff;
+
+  font-size: 12px;
+  font-weight: 700;
+  cursor: pointer;
+
+  transition: background 0.25s ease;
+}
+
+.cr-popup-button:hover {
+  background: #1d4ed8;
+}
+.cr-leaflet-map .leaflet-control-zoom {
+  border: none;
+  border-radius: 9px;
+  overflow: hidden;
+  box-shadow: 0 3px 12px rgba(15, 23, 42, 0.15);
+}
+
+.cr-leaflet-map .leaflet-control-zoom a {
+  color: #2563eb;
+  border-bottom: 1px solid #e2e8f0;
+}
+.cr-map-legend {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 17px;
+
+  margin-top: 19px;
+  padding: 14px 5px 3px;
+}
+
+.cr-map-legend > span {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+
+  color: #475569;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.cr-map-legend .cr-legend-title {
+  color: #172033;
+  font-weight: 750;
+}
+
+.cr-legend-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+.cr-legend-dot.low {
+  background: #16a34a;
+}
+
+.cr-legend-dot.medium {
+  background: #2563eb;
+}
+
+.cr-legend-dot.high {
+  background: #ea580c;
+}
+
+.cr-legend-dot.urgent {
+  background: #dc2626;
+}
+.cr-map-empty {
+  margin-top: 15px;
+  padding: 17px;
+
+  text-align: center;
+  background: #f8fafc;
+  border-radius: 11px;
+}
+
+.cr-map-empty p {
+  margin: 0 0 5px;
+  color: #334155;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.cr-map-empty span {
+  color: #94a3b8;
+  font-size: 11px;
+}
+@media (min-width: 1200px) {
+  .cr-issue-map-section {
+    padding: 28px;
+  }
+
+  .cr-issue-map-heading h2 {
+    font-size: 27px;
+  }
+}
+@media (max-width: 768px) {
+  .cr-issue-map-section {
+    padding: 19px;
+    border-radius: 16px;
+  }
+
+  .cr-issue-map-heading h2 {
+    font-size: 22px;
+  }
+
+  .cr-issue-map-container {
+    border-radius: 12px;
+  }
+
+  .cr-map-legend {
+    gap: 13px;
+  }
+}
+@media (max-width: 480px) {
+  .cr-issue-map-section {
+    padding: 15px;
+    margin: 12px auto;
+    border-radius: 14px;
+  }
+
+  .cr-issue-map-heading {
+    align-items: flex-start;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+
+  .cr-issue-map-heading h2 {
+    font-size: 20px;
+  }
+
+  .cr-issue-map-heading p {
+    font-size: 12px;
+  }
+
+  .cr-map-count {
+    padding: 8px 12px;
+    font-size: 11px;
+  }
+
+  .cr-issue-map-container {
+    min-height: 280px;
+    border-radius: 11px;
+  }
+
+  .cr-leaflet-map {
+    min-height: 280px;
+  }
+
+  .cr-map-legend {
+    gap: 12px;
+    padding-top: 14px;
+  }
+
+  .cr-map-legend > span {
+    font-size: 11px;
+  }
+}
+@media (max-width: 350px) {
+  .cr-issue-map-section {
+    padding: 11px;
+  }
+
+  .cr-issue-map-heading h2 {
+    font-size: 18px;
+  }
+
+  .cr-map-legend {
+    gap: 9px;
+  }
+
+  .cr-map-legend > span {
+    font-size: 10px;
+  }
+
+  .cr-issue-map-container,
+  .cr-leaflet-map {
+    min-height: 250px;
+  }
+}

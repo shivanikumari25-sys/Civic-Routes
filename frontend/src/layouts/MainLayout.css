@@ -1,0 +1,62 @@
+
+/* =====================================
+   CIVIC ROUTES - MAIN LAYOUT
+===================================== */
+
+.cr-main-layout {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+
+  background: #f8fafc;
+  color: #172033;
+
+  font-family: "Inter", "Segoe UI", sans-serif;
+}
+
+/* Navbar */
+
+.cr-main-header {
+  width: 100%;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+
+  background: #ffffff;
+}
+
+/* Main Content */
+
+.cr-main-content {
+  flex: 1;
+  width: 100%;
+  min-width: 0;
+  min-height: 60vh;
+
+  padding: 25px 0;
+
+  box-sizing: border-box;
+}
+
+/* Footer */
+
+.cr-main-footer {
+  width: 100%;
+  margin-top: auto;
+  background: #0f172a;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+  .cr-main-content {
+    padding: 18px 0;
+  }
+}
+
+@media (max-width: 480px) {
+  .cr-main-content {
+    padding: 12px 0;
+  }
+}

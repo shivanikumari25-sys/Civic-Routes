@@ -1,0 +1,28 @@
+
+.cr-loader-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  padding: 35px;
+  color: #64748b;
+  font-size: 14px;
+}
+
+.cr-loader-icon {
+  color: #2563eb;
+  animation: cr-loader-spin 1s linear infinite;
+}
+
+.cr-loader-fullscreen {
+  min-height: 100vh;
+  width: 100%;
+  background: #f8fafc;
+}
+
+@keyframes cr-loader-spin {
+  to {
+    transform: rotate(360deg);
+  }
+}

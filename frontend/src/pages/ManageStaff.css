@@ -1,0 +1,86 @@
+
+.staff-page {
+  padding: 28px;
+}
+
+.staff-page h1 {
+  font-size: 28px;
+  color: #1e293b;
+}
+
+.staff-subtitle {
+  color: #64748b;
+  margin: 8px 0 25px;
+}
+
+.staff-form {
+  background: white;
+  padding: 24px;
+  max-width: 550px;
+  border-radius: 12px;
+  margin-bottom: 25px;
+  box-shadow: 0 2px 12px #0000000c;
+}
+
+.staff-form h3 {
+  margin-bottom: 15px;
+}
+
+.staff-form input {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+}
+
+.staff-form button {
+  padding: 11px 20px;
+  border: none;
+  background: #2563eb;
+  color: white;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.staff-search {
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  margin-bottom: 20px;
+}
+
+.staff-table-wrap {
+  overflow-x: auto;
+  background: white;
+  padding: 15px;
+  border-radius: 12px;
+}
+
+.staff-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 550px;
+}
+
+.staff-table th,
+.staff-table td {
+  text-align: left;
+  padding: 15px;
+  border-bottom: 1px solid #e2e8f0;
+}
+
+.staff-table th {
+  background: #f8fafc;
+}
+
+.staff-table button {
+  border: none;
+  background: #fee2e2;
+  color: #dc2626;
+  padding: 8px 13px;
+  border-radius: 6px;
+  cursor: pointer;
+}

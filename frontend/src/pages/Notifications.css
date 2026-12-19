@@ -1,0 +1,128 @@
+
+.notifications-page {
+  padding: 28px;
+}
+
+.notification-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 25px;
+  gap: 15px;
+}
+
+.notification-header h1 {
+  font-size: 28px;
+  color: #1e293b;
+}
+
+.notification-header p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.notification-header button {
+  padding: 11px 18px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+}
+
+.notification-header button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.notification-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.notification-card {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding: 22px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 2px 12px #0000000c;
+}
+
+.notification-card.unread {
+  border-left: 4px solid #2563eb;
+  background: #f8fbff;
+}
+
+.notification-icon {
+  font-size: 25px;
+}
+
+.notification-content {
+  flex: 1;
+}
+
+.notification-content h3 {
+  color: #1e293b;
+  margin-bottom: 7px;
+}
+
+.notification-content p {
+  color: #64748b;
+  margin-bottom: 8px;
+}
+
+.notification-content small {
+  color: #94a3b8;
+}
+
+.notification-actions {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.notification-actions button {
+  border: none;
+  padding: 8px 12px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.notification-actions .notification-delete {
+  background: #fee2e2;
+  color: #dc2626;
+}
+
+.notification-empty {
+  background: white;
+  text-align: center;
+  padding: 60px 20px;
+  border-radius: 12px;
+  color: #64748b;
+}
+
+.notification-empty h2 {
+  font-size: 40px;
+  margin-bottom: 15px;
+}
+
+@media(max-width: 650px) {
+  .notification-card {
+    align-items: flex-start;
+    flex-wrap: wrap;
+  }
+
+  .notification-actions {
+    width: 100%;
+  }
+
+  .notification-header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
